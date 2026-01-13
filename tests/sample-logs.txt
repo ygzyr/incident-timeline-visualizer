@@ -1,0 +1,23 @@
+2024-01-13T14:32:05Z INFO [api] Application started successfully
+2024-01-13T14:32:06Z INFO [api] Listening on port 8080
+2024-01-13T14:32:07Z INFO [database] Connection pool initialized
+2024-01-13T14:32:08Z INFO [cache] Redis connection established
+2024-01-13T14:32:10Z INFO [api] Received request GET /users/123
+2024-01-13T14:32:11Z ERROR [database] Connection timeout after 5000ms
+2024-01-13T14:32:11Z WARN [api] Database query failed, retrying...
+2024-01-13T14:32:12Z ERROR [api] Failed to fetch user data: database unavailable
+2024-01-13T14:32:12Z ERROR [api] Request failed with status 500
+2024-01-13T14:32:13Z INFO [api] Received request GET /users/456
+2024-01-13T14:32:14Z ERROR [api] Failed to fetch user data: database unavailable
+2024-01-13T14:32:14Z ERROR [api] Request failed with status 500
+2024-01-13T14:32:15Z WARN [database] Connection pool exhausted
+2024-01-13T14:32:16Z ERROR [api] Failed to fetch user data: database unavailable
+2024-01-13T14:32:16Z ERROR [api] Request failed with status 500
+2024-01-13T14:32:17Z ERROR [cache] Cache write failed: connection refused
+2024-01-13T14:32:18Z INFO [api] Received request GET /health
+2024-01-13T14:32:18Z WARN [api] Health check degraded: database unavailable
+2024-01-13T14:32:20Z ERROR [database] Max connection attempts reached
+2024-01-13T14:32:21Z ERROR [api] Circuit breaker opened for database
+2024-01-13T14:32:25Z INFO [database] Connection restored
+2024-01-13T14:32:26Z INFO [api] Circuit breaker closed
+2024-01-13T14:32:27Z INFO [api] Service recovered

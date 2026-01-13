@@ -1,0 +1,138 @@
+{
+    "timestamp": "2024-01-13T14:32:05Z",
+    "level": "info",
+    "service": "api",
+    "message": "Application started successfully"
+}
+{
+    "timestamp": "2024-01-13T14:32:06Z",
+    "level": "info",
+    "service": "api",
+    "message": "Listening on port 8080"
+}
+{
+    "timestamp": "2024-01-13T14:32:07Z",
+    "level": "info",
+    "service": "database",
+    "message": "Connection pool initialized"
+}
+{
+    "timestamp": "2024-01-13T14:32:08Z",
+    "level": "info",
+    "service": "cache",
+    "message": "Redis connection established"
+}
+{
+    "timestamp": "2024-01-13T14:32:10Z",
+    "level": "info",
+    "service": "api",
+    "message": "Received request GET /users/123"
+}
+{
+    "timestamp": "2024-01-13T14:32:11Z",
+    "level": "error",
+    "service": "database",
+    "message": "Connection timeout after 5000ms"
+}
+{
+    "timestamp": "2024-01-13T14:32:11Z",
+    "level": "warn",
+    "service": "api",
+    "message": "Database query failed, retrying..."
+}
+{
+    "timestamp": "2024-01-13T14:32:12Z",
+    "level": "error",
+    "service": "api",
+    "message": "Failed to fetch user data: database unavailable"
+}
+{
+    "timestamp": "2024-01-13T14:32:12Z",
+    "level": "error",
+    "service": "api",
+    "message": "Request failed with status 500"
+}
+{
+    "timestamp": "2024-01-13T14:32:13Z",
+    "level": "info",
+    "service": "api",
+    "message": "Received request GET /users/456"
+}
+{
+    "timestamp": "2024-01-13T14:32:14Z",
+    "level": "error",
+    "service": "api",
+    "message": "Failed to fetch user data: database unavailable"
+}
+{
+    "timestamp": "2024-01-13T14:32:14Z",
+    "level": "error",
+    "service": "api",
+    "message": "Request failed with status 500"
+}
+{
+    "timestamp": "2024-01-13T14:32:15Z",
+    "level": "warn",
+    "service": "database",
+    "message": "Connection pool exhausted"
+}
+{
+    "timestamp": "2024-01-13T14:32:16Z",
+    "level": "error",
+    "service": "api",
+    "message": "Failed to fetch user data: database unavailable"
+}
+{
+    "timestamp": "2024-01-13T14:32:16Z",
+    "level": "error",
+    "service": "api",
+    "message": "Request failed with status 500"
+}
+{
+    "timestamp": "2024-01-13T14:32:17Z",
+    "level": "error",
+    "service": "cache",
+    "message": "Cache write failed: connection refused"
+}
+{
+    "timestamp": "2024-01-13T14:32:18Z",
+    "level": "info",
+    "service": "api",
+    "message": "Received request GET /health"
+}
+{
+    "timestamp": "2024-01-13T14:32:18Z",
+    "level": "warn",
+    "service": "api",
+    "message": "Health check degraded: database unavailable"
+}
+{
+    "timestamp": "2024-01-13T14:32:20Z",
+    "level": "error",
+    "service": "database",
+    "message": "Max connection attempts reached"
+}
+{
+    "timestamp": "2024-01-13T14:32:21Z",
+    "level": "error",
+    "service": "api",
+    "message": "Circuit breaker opened for database"
+}
+{
+    "timestamp": "2024-01-13T14:32:25Z",
+    "level": "info",
+    "service": "database",
+    "message": "Connection restored"
+}
+{
+    "timestamp": "2024-01-13T14:32:26Z",
+    "level": "info",
+    "service": "api",
+    "message": "Circuit breaker closed"
+}
+{
+    "timestamp": "2024-01-13T14:32:27Z",
+    "level": "info",
+    "service": "api",
+    "message": "Service recovered"
+}
